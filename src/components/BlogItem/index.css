@@ -1,0 +1,45 @@
+/* Write your CSS code here */
+.BlogItem-container {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 10px;
+}
+.img-container {
+  margin-right: 10px;
+}
+.item-link {
+  text-decoration: none;
+}
+.img {
+  height: 150px;
+  width: 150px;
+}
+.discription-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.avatarUrl {
+  height: 30px;
+  width: 30px;
+  padding-right: 8px;
+  border-radius: 20px;
+}
+.discription-title {
+  color: #000000;
+  text-decoration: none;
+}
+.discription-heading {
+  color: #8e8e8e;
+  font-size: 15px;
+  text-decoration: none;
+}
+.discription-profile {
+  display: flex;
+  align-items: center;
+}
+.author {
+  text-decoration: none;
+
+  color: #8e8e8e;
+}
